@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Basketball -woman Registration</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .form-container {
+      background: white;
+      width: 400px;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="file"] {
+      width: 100%;
+      padding: 12px;
+      margin-top: 8px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    input:focus {
+      border-color: #2a5298;
+      outline: none;
+      box-shadow: 0 0 5px rgba(42, 82, 152, 0.5);
+    }
+
+    label {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #2a5298;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #1e3c72;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="form-container">
+    <h2>🏀 Basketball - women Registration</h2>
+
+    <form action="http://localhost:5000/register" method="POST" enctype="multipart/form-data">
+
+      <input type="text" name="name" placeholder="Full Name" required>
+
+      <input type="email" name="email" placeholder="Email Address" required>
+
+      <input type="text" name="phone" placeholder="Phone Number" required>
+
+      <input type="text" name="college" placeholder="College Name" required>
+
+      <input type="hidden" name="sport" value="basketball-woman">
+
+      <label>Upload Payment Screenshot:</label>
+      <input type="file" name="payment" required>
+
+      <button type="submit">Submit Registration</button>
+
+    </form>
+  </div>
+
+</body>
+</html>

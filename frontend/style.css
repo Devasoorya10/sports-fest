@@ -1,0 +1,203 @@
+/* Base Styling for index.html */
+.reg-body {
+  min-height: 100vh;
+  background:linear-gradient(hotpink,white);/* Navy Blue Theme */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.full-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  flex-direction: column;
+  color:rgb(133, 31, 82);
+}
+
+.fisat-title {
+  font-size: 7rem;
+  letter-spacing: 6px;
+  color: #db0f82;
+  margin-bottom: -20px;
+  font-weight: bold;
+}
+
+.cup-title {
+  font-size: 4rem;
+  color: #ef3887; /* Green accent */
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.event-description {
+  font-size: 1.8rem;
+  color: #ed0553;
+  margin-top: 20px;
+}
+
+.event-dates {
+  font-size: 1.6rem;
+  color: #b10f0f;
+  margin-top: 15px;
+}
+
+.cta-container {
+  margin-top: 40px;
+}
+
+.cta-text {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #1e0101;
+}
+
+.submit-btn {
+  padding: 18px 40px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #99117e, #ef38a6);
+  font-size: 18px;
+  font-weight: bold;
+  color: #003333;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-top: 20px;
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Registration page layout */
+.reg-page {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 50px 20px;
+  background: #f0f4f8;
+  height: 100vh;
+  flex-wrap: wrap;
+}
+
+.sport-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  height: 350px;
+  padding: 40px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-bottom: 20px;
+}
+
+.sport-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.sport-card h3 {
+  font-size: 2rem;
+  color: #003366;
+}
+
+.sport-card p {
+  font-size: 1.1rem;
+  color: #666;
+  margin-top: 10px;
+}
+
+.sport-card a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #003366;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.sport-card a:hover {
+  background-color: #1e40af;
+}
+
+/* Rules Page Styling */
+.rules-page {
+  padding: 40px;
+  background: #f9f9f9;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.rules-description {
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.rules h3 {
+  font-size: 1.8rem;
+  margin-top: 20px;
+}
+
+.rules ul {
+  text-align: left;
+  margin: 20px 0;
+}
+
+.terms {
+  margin-top: 20px;
+  font-size: 1.2rem;
+}
+
+#generate-qr-btn {
+  margin-top: 30px;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#generate-qr-btn:disabled {
+  background-color: #a2a2a2;
+  cursor: not-allowed;
+}
+
+#qr-code-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+#qrcode {
+  margin: 20px auto;
+}
+
+#image-upload {
+  margin-top: 20px;
+  font-size: 1.2rem;
+}
+
+/* Additional Styles for Buttons, Terms, and Upload */
+button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #a2a2a2;
+  cursor: not-allowed;
+}
